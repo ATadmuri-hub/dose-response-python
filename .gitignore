@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Reconstructed input data, rebuilt by generate_demo_data.py. Not committed:
+# it is derived output, not a source, and the README documents how to rebuild it.
+data/
